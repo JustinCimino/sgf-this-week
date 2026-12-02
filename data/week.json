@@ -1,181 +1,162 @@
 {
-  "weekStart": "2026-11-25",
-  "weekEnd": "2026-12-01",
-  "updatedAt": "2026-11-25T07:20:00-06:00",
-  "summary": "Thanksgiving weekend brings Rudolph's opening at the Landers, Gardens Aglow's first nights, Missouri State football against No. 21 Liberty, a Last Waltz tribute and MOJO's Swingin' Christmas Saturday, and the new Branson Christkindlmarkt. Earlier in the week, the Turkey Trot runs Thanksgiving morning (snow is possible) and Christmas Vacation screens at the Gillioz on Black Friday.",
+  "weekStart": "2026-12-02",
+  "weekEnd": "2026-12-08",
+  "updatedAt": "2026-12-02T07:30:00-06:00",
+  "summary": "This weekend brings Jeff Dye at the Comedy Club, the IMAGINE Lennon tribute at the Gillioz Saturday, the Midtown Victorian and SMMA holiday home tours, Gardens Aglow, and a Missouri State basketball doubleheader plus the Branson Adoration Parade on Sunday. The Lion King opens its Hammons Hall run Wednesday, and First Friday Art Walk fills downtown on Dec. 4.",
   "events": [
     {
-      "day": "2026-11-25",
+      "day": "2026-12-02",
+      "time": "",
+      "title": "Sea of Lights Enchanted Christmas",
+      "venue": "Wonders of Wildlife",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://wondersofwildlife.org/seasons/",
+      "note": "Open daily since Nov. 1; included with general admission, free for members.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-02",
       "time": "",
       "title": "An Old Time Christmas",
       "venue": "Silver Dollar City",
       "town": "Branson",
       "price": "",
       "url": "https://www.silverdollarcity.com/press/christmas-2026/",
-      "note": "Runs Nov. 7 to Jan. 2 with 6.5 million lights and the Stars, Lights & Christmas Nights Parade; Heart of Christmas with Lindley Creek plays through Dec. 3. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "note": "Runs through Jan. 2 with 6.5 million lights and the Stars, Lights & Christmas Nights Parade. Hours vary by day.",
       "tags": [
         "family",
         "festival"
       ]
     },
     {
-      "day": "2026-11-25",
-      "time": "",
-      "title": "Sea of Lights",
-      "venue": "Wonders of Wildlife",
-      "town": "Springfield",
-      "price": "",
-      "url": "https://www.springfieldmo.org/blog/post/holiday-events-you-have-to-attend-this-year/",
-      "note": "Open daily since Nov. 1; included with general admission. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "family"
-      ]
-    },
-    {
-      "day": "2026-11-25",
+      "day": "2026-12-02",
       "time": "",
       "title": "Santa's Wonderland",
       "venue": "Bass Pro Shops Outdoor World",
       "town": "Springfield",
       "price": "Free",
       "url": "https://www.springfieldmo.org/blog/post/holiday-events-you-have-to-attend-this-year/",
-      "note": "Free photo with Santa and kids' activities, Nov. 7 to Dec. 24. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "note": "Runs through Dec. 24; free photo with Santa.",
       "tags": [
         "family"
       ]
     },
     {
-      "day": "2026-11-25",
-      "time": "",
-      "title": "Rudolph the Red-Nosed Reindeer (preview)",
-      "venue": "Landers Theatre",
-      "town": "Springfield",
-      "price": "",
-      "url": "https://www.springfieldlittletheatre.org/show/rudolph/",
-      "note": "The theatre's posted schedule lists 7:30 p.m. for the preview; times not taken from 417 Magazine or It's All Downtown, so check before going. Rated G; adults $35 to $60. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "theatre",
-        "family"
-      ]
-    },
-    {
-      "day": "2026-11-25",
+      "day": "2026-12-02",
       "time": "Dusk to 10 p.m.",
       "title": "Trail of Lights",
       "venue": "The Shepherd of the Hills",
       "town": "Branson",
       "price": "$30 to $35 per carload",
       "url": "https://theshepherdofthehills.com/trail-of-lights/",
-      "note": "Drive-through lights nightly through Jan. 2; until 11 p.m. Fridays and Saturdays. $3 off for locals and veterans. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "note": "Drive-through lights nightly through Jan. 2; open until 11 p.m. Fridays and Saturdays.",
       "tags": [
         "family",
         "outdoors"
       ]
     },
     {
-      "day": "2026-11-25",
-      "time": "7 p.m.",
-      "title": "Thanksgiving Eve Comedy Bash",
-      "venue": "Springfield Comedy Club",
+      "day": "2026-12-02",
+      "time": "5:45 p.m.",
+      "title": "Drury Women's Basketball vs. Rockhurst",
+      "venue": "O'Reilly Family Event Center",
       "town": "Springfield",
       "price": "",
-      "url": "https://www.comedyspringfield.com/calendar",
-      "note": "Local comics. Club is closed Thanksgiving Day. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "url": "https://drurypanthers.com/sports/womens-basketball/schedule",
       "tags": [
-        "comedy"
+        "sports"
       ]
     },
     {
-      "day": "2026-11-25",
-      "time": "7:30 p.m.",
-      "title": "Fatherland (open-caption screening)",
+      "day": "2026-12-02",
+      "time": "7 p.m.",
+      "title": "Big Screen Classics: City Slickers (1991)",
       "venue": "Moxie Cinema",
       "town": "Springfield",
       "price": "",
-      "url": "https://moxiecinema.com/films/fatherland",
-      "note": "Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "url": "https://moxiecinema.com/news-events/events/big-screen-classics-2026",
       "tags": [
         "film"
       ]
     },
     {
-      "day": "2026-11-25",
-      "time": "7:45 p.m.",
-      "title": "Drury Men's Basketball vs. Central Missouri",
-      "venue": "O'Reilly Family Event Center",
+      "day": "2026-12-02",
+      "time": "7:30 p.m.",
+      "title": "Disney's The Lion King (opening night)",
+      "venue": "Juanita K. Hammons Hall",
       "town": "Springfield",
       "price": "",
-      "url": "https://drurypanthers.com/sports/mens-basketball/schedule",
-      "note": "Final night of the DoubleTree by Hilton Thanksgiving Classic. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "sports"
-      ]
-    },
-    {
-      "day": "2026-11-26",
-      "time": "",
-      "title": "Thanksgiving Buffet at The Ozark Mill",
-      "venue": "Finley Farms",
-      "town": "Ozark",
-      "price": "$38, ages 4 to 12 $18",
-      "url": "https://finleyfarmsmo.com/events/thanksgiving-at-the-ozark-mill-2026/",
-      "note": "Reservations required. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "food"
-      ]
-    },
-    {
-      "day": "2026-11-26",
-      "time": "8 a.m.",
-      "title": "32nd Annual Turkey Trot 5K",
-      "venue": "Springfield Expo Center",
-      "town": "Springfield",
-      "price": "$45, kids 12 and under $40",
-      "url": "https://www.parkboard.org/turkeytrot",
-      "note": "Run or walk, rain, snow or shine. Race-morning packet pickup 6 to 7:15 a.m.; online registration open until race morning. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "outdoors",
-        "family",
-        "sports"
-      ]
-    },
-    {
-      "day": "2026-11-26",
-      "time": "11:30 a.m. to 1:30 p.m.",
-      "title": "Love Your Neighbors Thanksgiving Feast",
-      "venue": "Our Lady of the Lake Catholic Parish Center",
-      "town": "Branson",
-      "price": "Free",
-      "url": "https://www.ky3.com/2026/11/25/elevate-branson-thanksgiving-tradition-makes-sure-no-one-spends-holiday-alone/",
-      "note": "Elevate Branson's free community meal, open to all with no income requirements. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "food",
-        "family"
-      ]
-    },
-    {
-      "day": "2026-11-27",
-      "time": "",
-      "title": "Rudolph the Red-Nosed Reindeer (opening night)",
-      "venue": "Landers Theatre",
-      "town": "Springfield",
-      "price": "",
-      "url": "https://www.springfieldlittletheatre.org/show/rudolph/",
-      "note": "The theatre's posted schedule lists 7:30 p.m.; times not taken from 417 Magazine or It's All Downtown, so check before going. Rated G; adults $35 to $60. Runs through Dec. 13. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "url": "https://www.hammonshall.com/viewshow.aspx?ID=4081",
+      "note": "Touring Broadway production runs through Dec. 12.",
       "tags": [
         "theatre",
         "family"
       ]
     },
     {
-      "day": "2026-11-27",
+      "day": "2026-12-02",
+      "time": "7:45 p.m.",
+      "title": "Drury Men's Basketball vs. Rockhurst",
+      "venue": "O'Reilly Family Event Center",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://drurypanthers.com/sports/mens-basketball/schedule",
+      "tags": [
+        "sports"
+      ]
+    },
+    {
+      "day": "2026-12-03",
+      "time": "",
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "venue": "Landers Theatre",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.springfieldlittletheatre.org/show/rudolph/",
+      "note": "Springfield Little Theatre; runs through Dec. 13. Check the theatre for showtimes.",
+      "tags": [
+        "theatre",
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-03",
+      "time": "10 a.m. to 2 p.m.",
+      "title": "Clayworks Ceramics Sale",
+      "venue": "Brick City Gallery, Missouri State",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.ksmu.org/community-calendar",
+      "note": "Student pottery sale benefiting the Clayworks student group.",
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "day": "2026-12-03",
+      "time": "1 p.m. and 7:30 p.m.",
+      "title": "Disney's The Lion King",
+      "venue": "Juanita K. Hammons Hall",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.hammonshall.com/viewshow.aspx?ID=4081",
+      "tags": [
+        "theatre",
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-03",
       "time": "4 p.m. to 8 p.m.",
-      "title": "Branson Christkindlmarkt (opening day)",
+      "title": "Branson Christkindlmarkt",
       "venue": "The Shoppes at Branson Meadows",
       "town": "Branson",
       "price": "Free",
       "url": "https://www.bransonchristkindlmarkt.com/",
-      "note": "New European-style Christmas market with artisan vendors, food, live entertainment and a 26-foot tree. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "note": "German-style holiday market, Thursdays through Sundays.",
       "tags": [
         "festival",
         "food",
@@ -183,109 +164,39 @@
       ]
     },
     {
-      "day": "2026-11-27",
-      "time": "5 p.m. to 8:30 p.m.",
-      "title": "Gardens Aglow",
-      "venue": "Mizumoto Japanese Stroll Garden",
-      "town": "Springfield",
-      "price": "",
-      "url": "https://www.friendsofthegarden.org/events/gardens-aglow/",
-      "note": "Opening weekend of the light festival; also Dec. 4 to 6, 11 to 13, 16 to 23 and 26 to 27. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "family",
-        "outdoors"
-      ]
-    },
-    {
-      "day": "2026-11-27",
-      "time": "7 p.m. and 9:45 p.m.",
-      "title": "Katherine Blanford",
-      "venue": "Springfield Comedy Club",
-      "town": "Springfield",
-      "price": "",
-      "url": "https://www.comedyspringfield.com/calendar",
-      "note": "Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "comedy"
-      ]
-    },
-    {
-      "day": "2026-11-27",
-      "time": "8 p.m.",
-      "title": "National Lampoon's Christmas Vacation",
-      "venue": "Gillioz Theatre",
-      "town": "Springfield",
-      "price": "$12 to $25",
-      "url": "https://gillioztheatre.com/event/fall-classics-national-lampoons-christmas-vacation-2026/gillioz-theatre/e-springfield-missouri/",
-      "note": "Annual Black Friday big-screen showing; doors 7 p.m. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "film"
-      ]
-    },
-    {
-      "day": "2026-11-28",
-      "time": "",
-      "title": "Small Business Saturday",
-      "venue": "Downtown Springfield",
-      "town": "Springfield",
-      "price": "Free",
-      "url": "https://www.itsalldowntown.com/",
-      "note": "Shop local downtown; check It's All Downtown for this year's promotions. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "family"
-      ]
-    },
-    {
-      "day": "2026-11-28",
-      "time": "",
-      "title": "Heartland Holiday Market",
-      "venue": "Springfield Expo Center",
-      "town": "Springfield",
-      "price": "",
-      "url": "https://www.springfieldmo.org/blog/post/holiday-markets-to-attend-this-year-around-the-ozarks/",
-      "note": "Handmade gifts, decor and treats from local makers, plus Santa visits. Runs Nov. 28 to 29; hours not posted. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "family",
-        "food"
-      ]
-    },
-    {
-      "day": "2026-11-28",
+      "day": "2026-12-04",
       "time": "",
       "title": "Rudolph the Red-Nosed Reindeer",
       "venue": "Landers Theatre",
       "town": "Springfield",
       "price": "",
       "url": "https://www.springfieldlittletheatre.org/show/rudolph/",
-      "note": "The theatre's posted schedule lists a 2 p.m. matinee; times not taken from 417 Magazine or It's All Downtown, so check before going. Rated G; adults $35 to $60. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
       "tags": [
         "theatre",
         "family"
       ]
     },
     {
-      "day": "2026-11-28",
-      "time": "10 a.m. to 2 p.m.",
-      "title": "C-Street Christmas Market",
-      "venue": "Historic Commercial Street",
-      "town": "Springfield",
-      "price": "",
-      "url": "https://www.springfieldmo.org/blog/post/holiday-markets-to-attend-this-year-around-the-ozarks/",
-      "note": "Saturdays Nov. 7 to Dec. 19. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "day": "2026-12-04",
+      "time": "",
+      "title": "Heart of Christmas with Triumphant Quartet",
+      "venue": "Red Gold Heritage Hall, Silver Dollar City",
+      "town": "Branson",
+      "price": "$30",
+      "url": "https://www.silverdollarcity.com/theme-park/attractions/shows-entertainment/",
+      "note": "Dec. 4 to 7. Reserved seats listed at $30 plus tax.",
       "tags": [
-        "food",
-        "family"
+        "music"
       ]
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-12-04",
       "time": "Noon to 8 p.m.",
       "title": "Branson Christkindlmarkt",
       "venue": "The Shoppes at Branson Meadows",
       "town": "Branson",
       "price": "Free",
       "url": "https://www.bransonchristkindlmarkt.com/",
-      "note": "Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
       "tags": [
         "festival",
         "food",
@@ -293,109 +204,155 @@
       ]
     },
     {
-      "day": "2026-11-28",
-      "time": "1 p.m.",
-      "title": "Missouri State Football vs. No. 21 Liberty",
-      "venue": "Robert W. Plaster Stadium",
+      "day": "2026-12-04",
+      "time": "5 p.m. to 8 p.m.",
+      "title": "Santa Weekends on the Square",
+      "venue": "Park Central Square",
       "town": "Springfield",
-      "price": "From $20",
-      "url": "https://missouristatebears.com/news/2026/11/24/football-mo-state-takes-on-no-21-liberty-in-senior-day-finale",
-      "note": "Senior Day and regular-season finale; first ranked FBS team to visit Plaster Stadium. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "price": "Free",
+      "url": "https://www.springfieldmo.gov/m/newsflash",
+      "note": "Visits with Santa and Mrs. Claus plus lighted holiday train rides.",
       "tags": [
-        "sports"
+        "family"
       ]
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-12-04",
+      "time": "5 p.m. to 8:30 p.m.",
+      "title": "Midtown Victorian Christmas Homes Tour",
+      "venue": "Starts at Drury Diversity Center, 803 Drury Lane",
+      "town": "Springfield",
+      "price": "$15 advance, $20 day of",
+      "url": "https://www.ksmu.org/community-calendar",
+      "note": "Shuttles run between decorated historic homes. Continues Saturday noon to 4:30 p.m.",
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "day": "2026-12-04",
       "time": "5 p.m. to 8:30 p.m.",
       "title": "Gardens Aglow",
       "venue": "Mizumoto Japanese Stroll Garden",
       "town": "Springfield",
       "price": "",
       "url": "https://www.friendsofthegarden.org/events/gardens-aglow/",
-      "note": "Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "note": "Lantern-lit garden walk; also Dec. 5 and 6.",
       "tags": [
         "family",
         "outdoors"
       ]
     },
     {
-      "day": "2026-11-28",
-      "time": "6 p.m. and 8:45 p.m.",
-      "title": "Katherine Blanford",
+      "day": "2026-12-04",
+      "time": "6 p.m. to 9 p.m.",
+      "title": "First Friday Art Walk",
+      "venue": "Downtown Springfield",
+      "town": "Springfield",
+      "price": "Free",
+      "url": "https://brickcitygallery.missouristate.edu/exhibition-schedule.htm",
+      "note": "Self-guided gallery walk; Brick City Gallery shows its BFA senior exhibition.",
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "day": "2026-12-04",
+      "time": "7 p.m. and 9:45 p.m.",
+      "title": "Jeff Dye",
       "venue": "Springfield Comedy Club",
       "town": "Springfield",
       "price": "",
-      "url": "https://www.comedyspringfield.com/calendar",
-      "note": "Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "url": "https://www.comedyspringfield.com/events",
       "tags": [
         "comedy"
       ]
     },
     {
-      "day": "2026-11-28",
-      "time": "7 p.m.",
-      "title": "The Last Waltz 50th Anniversary Tribute",
-      "venue": "Tie & Timber Beer Co.",
-      "town": "Springfield",
-      "price": "$15 advance, $20 at the door",
-      "url": "https://www.ksmu.org/news/2026-11-24/local-concert-to-celebrate-50th-anniversary-of-the-last-waltz",
-      "note": "Springfield musicians, including Big Smith's Jody Bilyeu, play The Band's farewell concert. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "music"
-      ]
-    },
-    {
-      "day": "2026-11-28",
+      "day": "2026-12-04",
       "time": "7:30 p.m.",
-      "title": "MOJO: A Swingin' Christmas",
-      "venue": "Gillioz Theatre",
-      "town": "Springfield",
-      "price": "$29 to $34",
-      "url": "https://gillioztheatre.com/event/mojo-a-swingin-christmas/gillioz-theatre/e-springfield-missouri/",
-      "note": "Missouri Jazz Orchestra with guest vocalists and sing-alongs; doors 6:30 p.m., general admission. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "music",
-        "family"
-      ]
-    },
-    {
-      "day": "2026-11-29",
-      "time": "",
-      "title": "Heartland Holiday Market (final day)",
-      "venue": "Springfield Expo Center",
+      "title": "Disney's The Lion King",
+      "venue": "Juanita K. Hammons Hall",
       "town": "Springfield",
       "price": "",
-      "url": "https://www.springfieldmo.org/blog/post/holiday-markets-to-attend-this-year-around-the-ozarks/",
-      "note": "Hours not posted. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
-      "tags": [
-        "family",
-        "food"
-      ]
-    },
-    {
-      "day": "2026-11-29",
-      "time": "",
-      "title": "Rudolph the Red-Nosed Reindeer",
-      "venue": "Landers Theatre",
-      "town": "Springfield",
-      "price": "",
-      "url": "https://www.springfieldlittletheatre.org/show/rudolph/",
-      "note": "The theatre's posted schedule lists a 2 p.m. matinee; times not taken from 417 Magazine or It's All Downtown, so check before going. Rated G; adults $35 to $60. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "url": "https://www.hammonshall.com/viewshow.aspx?ID=4081",
       "tags": [
         "theatre",
         "family"
       ]
     },
     {
-      "day": "2026-11-29",
-      "time": "1 p.m. to 6 p.m.",
+      "day": "2026-12-05",
+      "time": "",
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "venue": "Landers Theatre",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.springfieldlittletheatre.org/show/rudolph/",
+      "note": "Morning, matinee and evening performances.",
+      "tags": [
+        "theatre",
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "10 a.m. to 2 p.m.",
+      "title": "Eden Village Christmas Market and Open House",
+      "venue": "Eden Village 1, 2801 E. Division St.",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.ksmu.org/community-calendar",
+      "note": "Holiday shopping supporting residents who have experienced chronic homelessness.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "10 a.m. to 3 p.m.",
+      "title": "SMMA Holiday Homes Tour",
+      "venue": "University Heights, Rountree, Walnut Street and Brentwood",
+      "town": "Springfield",
+      "price": "$25 to $50",
+      "url": "https://www.ksmu.org/community-calendar",
+      "note": "Seven decorated homes; proceeds support arts education.",
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "10 a.m. to 4 p.m.",
+      "title": "Sacred Heart Church Vendor Craft Sale",
+      "venue": "Sacred Heart Church",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.ksmu.org/community-calendar",
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "Noon to 4:30 p.m.",
+      "title": "Midtown Victorian Christmas Homes Tour",
+      "venue": "Starts at Drury Diversity Center, 803 Drury Lane",
+      "town": "Springfield",
+      "price": "$15 advance, $20 day of",
+      "url": "https://www.ksmu.org/community-calendar",
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "Noon to 8 p.m.",
       "title": "Branson Christkindlmarkt",
       "venue": "The Shoppes at Branson Meadows",
       "town": "Branson",
       "price": "Free",
       "url": "https://www.bransonchristkindlmarkt.com/",
-      "note": "Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
       "tags": [
         "festival",
         "food",
@@ -403,28 +360,221 @@
       ]
     },
     {
-      "day": "2026-11-29",
+      "day": "2026-12-05",
+      "time": "1 p.m.",
+      "title": "Drury Women's Basketball vs. Illinois Springfield",
+      "venue": "O'Reilly Family Event Center",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://drurypanthers.com/sports/womens-basketball/schedule",
+      "note": "Drury Athletics Hall of Fame Day.",
+      "tags": [
+        "sports"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "1 p.m. to 5 p.m.",
+      "title": "A Visit with Santa & Holly Claus",
+      "venue": "Campbell United Methodist Church",
+      "town": "Springfield",
+      "price": "Free",
+      "url": "https://www.ksmu.org/community-calendar",
+      "note": "Photos and treats.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "2 p.m. and 7:30 p.m.",
+      "title": "Disney's The Lion King",
+      "venue": "Juanita K. Hammons Hall",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.hammonshall.com/viewshow.aspx?ID=4081",
+      "tags": [
+        "theatre",
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "3 p.m.",
+      "title": "Drury Men's Basketball vs. Illinois Springfield",
+      "venue": "O'Reilly Family Event Center",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://drurypanthers.com/sports/mens-basketball/schedule",
+      "note": "Drury Athletics Hall of Fame Day.",
+      "tags": [
+        "sports"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "5 p.m. to 8 p.m.",
+      "title": "Santa Weekends on the Square",
+      "venue": "Park Central Square",
+      "town": "Springfield",
+      "price": "Free",
+      "url": "https://www.springfieldmo.gov/m/newsflash",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-05",
       "time": "5 p.m. to 8:30 p.m.",
       "title": "Gardens Aglow",
       "venue": "Mizumoto Japanese Stroll Garden",
       "town": "Springfield",
       "price": "",
       "url": "https://www.friendsofthegarden.org/events/gardens-aglow/",
-      "note": "Last night of opening weekend; returns Dec. 4. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
       "tags": [
         "family",
         "outdoors"
       ]
     },
     {
-      "day": "2026-12-01",
-      "time": "7 p.m.",
-      "title": "Catch Your Breath: Not Broken Enough Tour",
-      "venue": "The Regency Live",
+      "day": "2026-12-05",
+      "time": "6 p.m. and 8:45 p.m.",
+      "title": "Jeff Dye",
+      "venue": "Springfield Comedy Club",
       "town": "Springfield",
       "price": "",
-      "url": "https://theregencylive.com/events",
-      "note": "With TX2, Arankai and Colorblind. All ages; doors 6 p.m. Also on the It's All Downtown calendar. Confirmed from a search excerpt of this page; the page itself could not be opened this week.",
+      "url": "https://www.comedyspringfield.com/events",
+      "tags": [
+        "comedy"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "7:30 p.m.",
+      "title": "IMAGINE 2026",
+      "venue": "Gillioz Theatre",
+      "town": "Springfield",
+      "price": "$29 to $34",
+      "url": "https://gillioztheatre.com/event/imagine-2026/gillioz-theatre/e-springfield-missouri/",
+      "note": "Local musicians reimagine Lennon and Beatles songs; the Gillioz's biggest annual fundraiser, held since 1985. Doors 6:30.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "day": "2026-12-06",
+      "time": "",
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "venue": "Landers Theatre",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.springfieldlittletheatre.org/show/rudolph/",
+      "note": "Sunday matinee.",
+      "tags": [
+        "theatre",
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-06",
+      "time": "1 p.m. and 6:30 p.m.",
+      "title": "Disney's The Lion King",
+      "venue": "Juanita K. Hammons Hall",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.hammonshall.com/viewshow.aspx?ID=4081",
+      "tags": [
+        "theatre",
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-06",
+      "time": "1 p.m. to 6 p.m.",
+      "title": "Branson Christkindlmarkt",
+      "venue": "The Shoppes at Branson Meadows",
+      "town": "Branson",
+      "price": "Free",
+      "url": "https://www.bransonchristkindlmarkt.com/",
+      "tags": [
+        "festival",
+        "food",
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-06",
+      "time": "2 p.m.",
+      "title": "Missouri State Women's Basketball vs. Central Arkansas",
+      "venue": "Great Southern Bank Arena",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://missouristatebears.com/sports/womens-basketball/schedule",
+      "tags": [
+        "sports"
+      ]
+    },
+    {
+      "day": "2026-12-06",
+      "time": "2 p.m. to 3 p.m.",
+      "title": "Bob Holden Community Jazz Ensemble: Holiday Concert",
+      "venue": "Library Center, Hatch Auditorium",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://programs.thelibrary.org/event/16019387",
+      "note": "Big band swing, traditional jazz and holiday favorites.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "day": "2026-12-06",
+      "time": "5 p.m.",
+      "title": "Branson Adoration Parade and Nativity Lighting",
+      "venue": "Historic Downtown Branson",
+      "town": "Branson",
+      "price": "Free",
+      "url": "https://bransonchamber.com/adoration-parade",
+      "note": "Long-running parade ending on Branson Landing Boulevard.",
+      "tags": [
+        "family",
+        "festival"
+      ]
+    },
+    {
+      "day": "2026-12-06",
+      "time": "5 p.m. to 8:30 p.m.",
+      "title": "Gardens Aglow",
+      "venue": "Mizumoto Japanese Stroll Garden",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.friendsofthegarden.org/events/gardens-aglow/",
+      "tags": [
+        "family",
+        "outdoors"
+      ]
+    },
+    {
+      "day": "2026-12-06",
+      "time": "6 p.m.",
+      "title": "Missouri State Men's Basketball vs. Tulsa",
+      "venue": "Great Southern Bank Arena",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://missouristatebears.com/sports/mens-basketball/schedule",
+      "tags": [
+        "sports"
+      ]
+    },
+    {
+      "day": "2026-12-07",
+      "time": "7:30 p.m.",
+      "title": "University Community Band Concert",
+      "venue": "First & Calvary Gymnasium",
+      "town": "Springfield",
+      "price": "",
+      "url": "https://www.missouristate.edu/Band/calendar-of-events.htm",
+      "note": "Missouri State band program.",
       "tags": [
         "music"
       ]
@@ -432,126 +582,149 @@
   ],
   "unconfirmed": [
     {
-      "day": "2026-11-26",
-      "time": "8 a.m.",
-      "title": "Turkey Scramble 5K trail race",
-      "venue": "",
-      "town": "Ozark",
-      "price": "",
-      "url": "https://www.active.com/springfield-mo/running/distance-running-races/32nd-annual-turkey-trot-5k-run-walk-presented-by-coxhealth-2026",
-      "note": "Mentioned in race-listing search results only; organizer page not found.",
+      "day": "2026-12-03",
+      "time": "7 p.m.",
+      "title": "EnviroFlick free documentary screening",
+      "venue": "Moxie Cinema",
+      "town": "Springfield",
+      "price": "Free",
+      "url": "https://www.springfieldmo.gov/m/newsflash",
+      "note": "Mentioned in a city news search excerpt with unclear dating; not found on Moxie's site.",
       "tags": [
-        "outdoors"
+        "film"
       ]
     },
     {
-      "day": "2026-11-27",
-      "time": "11 a.m.",
-      "title": "Black Friday Christmas Market",
-      "venue": "Springfield Expo Center",
+      "day": "2026-12-03",
+      "time": "8:30 p.m.",
+      "title": "Missouri State Choral Union Concert",
+      "venue": "Missouri State University",
       "town": "Springfield",
       "price": "",
-      "url": "https://www.promotix.com/event-discovery/cities/springfield-mo/events/",
-      "note": "Listed by Promotix only; may overlap with the Heartland Holiday Market.",
-      "tags": [
-        "family"
-      ]
-    },
-    {
-      "day": "2026-11-28",
-      "time": "",
-      "title": "An American Christmas",
-      "venue": "Freedom Encounter Theater",
-      "town": "Branson",
-      "price": "",
-      "url": "https://www.tripster.com/detail/an-american-christmas-branson",
-      "note": "Tripster listing only; runs Nov. 28 to Dec. 22.",
+      "url": "https://rcash.missouristate.edu/",
+      "note": "Listed on a Reynolds College page with an unusual 8:30 to 10:30 p.m. time; venue not given.",
       "tags": [
         "music"
       ]
     },
     {
-      "day": "2026-11-28",
-      "time": "",
-      "title": "Santa Weekends on the Square",
-      "venue": "Park Central Square",
-      "town": "Springfield",
+      "day": "2026-12-05",
+      "time": "1:30 p.m.",
+      "title": "Downtown Christmas parade (town unclear in excerpt)",
+      "venue": "",
+      "town": "",
       "price": "",
-      "url": "https://www.springfieldmo.gov/",
-      "note": "Mentioned in search results, but only 2025 dates could be found.",
+      "url": "https://www.ky3.com/2026/11/09/2026-christmas-parades-list-see-list-this-holiday-season/",
+      "note": "KY3 parade list only.",
       "tags": [
         "family"
       ]
     },
     {
-      "day": "2026-11-28",
-      "time": "10 a.m.",
-      "title": "Gingerbread House Decorating",
-      "venue": "1348 E. Cherry St.",
-      "town": "Springfield",
-      "price": "",
-      "url": "https://allevents.in/springfield-mo/all",
-      "note": "Listed by an aggregator search result only.",
-      "tags": [
-        "family",
-        "class"
-      ]
-    },
-    {
-      "day": "2026-11-28",
-      "time": "5 p.m.",
-      "title": "Hermitage Christmas Parade",
-      "venue": "Hermitage Square",
-      "town": "Hermitage",
+      "day": "2026-12-05",
+      "time": "3 p.m.",
+      "title": "Republic Christmas Parade",
+      "venue": "Main Street",
+      "town": "Republic",
       "price": "Free",
       "url": "https://www.ky3.com/2026/11/09/2026-christmas-parades-list-see-list-this-holiday-season/",
-      "note": "KY3 parade list only, not confirmed by the town; about 70 minutes north of Springfield.",
+      "note": "KY3 parade list only; not confirmed by the city.",
       "tags": [
-        "family",
-        "festival"
+        "family"
       ]
     },
     {
-      "day": "2026-11-28",
+      "day": "2026-12-05",
+      "time": "5 p.m.",
+      "title": "Marshfield Christmas Parade",
+      "venue": "Marshfield Square",
+      "town": "Marshfield",
+      "price": "Free",
+      "url": "https://www.ky3.com/2026/11/09/2026-christmas-parades-list-see-list-this-holiday-season/",
+      "note": "KY3 parade list only.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "5:30 p.m.",
+      "title": "Bolivar Christmas Parade",
+      "venue": "Southwest Baptist University to Bolivar Square",
+      "town": "Bolivar",
+      "price": "Free",
+      "url": "https://www.ky3.com/2026/11/09/2026-christmas-parades-list-see-list-this-holiday-season/",
+      "note": "KY3 parade list only.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-05",
+      "time": "6 p.m.",
+      "title": "Sparta Christmas Parade",
+      "venue": "Sparta Middle School",
+      "town": "Sparta",
+      "price": "Free",
+      "url": "https://www.ky3.com/2026/11/09/2026-christmas-parades-list-see-list-this-holiday-season/",
+      "note": "KY3 parade list only; Santa meet-and-greet at 3:30 p.m.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-05",
       "time": "9 p.m.",
-      "title": "CTRL: Neon Ultraviolet",
-      "venue": "The Regency Live",
+      "title": "Trippie Redd",
+      "venue": "The Regency Live (now The Complex), 307 Park Central East",
       "town": "Springfield",
       "price": "",
-      "url": "https://www.itsalldowntown.com/calendar/",
-      "note": "It's All Downtown entry looked garbled (mislabeled as Catch Your Breath); not on the venue page.",
+      "url": "https://americanarenas.com/venue/the-regency-live/",
+      "note": "Ticket aggregators only; not on a venue page.",
       "tags": [
         "music"
       ]
     },
     {
-      "day": "2026-11-29",
+      "day": "2026-12-06",
       "time": "2 p.m.",
-      "title": "Jeff & Sheri Easter",
-      "venue": "Red Gold Heritage Hall",
-      "town": "Branson",
+      "title": "Nixa Christmas Parade",
+      "venue": "Downtown Nixa",
+      "town": "Nixa",
+      "price": "Free",
+      "url": "https://www.ky3.com/2026/11/09/2026-christmas-parades-list-see-list-this-holiday-season/",
+      "note": "KY3 parade list only; the city page found was for 2025.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "day": "2026-12-07",
+      "time": "7 p.m.",
+      "title": "Ozarks Trombone Quartet: A Holiday Concert",
+      "venue": "Library Center, Hatch Auditorium",
+      "town": "Springfield",
       "price": "",
-      "url": "https://www.bandsintown.com/c/springfield-mo",
-      "note": "Bandsintown only; also listed Nov. 30 at 4 p.m.",
+      "url": "https://www.thelibrary.org/",
+      "note": "Library listings conflict: one says Dec. 7 at the Library Center, others say Dec. 14 at the Library Station.",
       "tags": [
         "music"
       ]
     }
   ],
   "couldNotRead": [
-    "All source websites could not be opened this run: the session's network policy blocked every site (417mag.com, itsalldowntown.com, comedyspringfield.com and others). Events were confirmed only from search excerpts of official pages.",
+    "All source websites could not be opened this run: the session's network policy blocked direct page reads (417mag.com, itsalldowntown.com, comedyspringfield.com). Events were confirmed from search excerpts of official pages.",
     "417 Magazine This Weekend",
     "It's All Downtown calendar",
-    "KSMU community calendar",
+    "KSMU community calendar (search excerpts only)",
     "City of Springfield RSS",
     "Park Board RSS",
     "Springfield-Greene County Library data feed",
-    "Great Southern Bank Arena event list",
-    "Hammons Hall (no show in range; Lion King starts Dec. 2)",
+    "Great Southern Bank Arena event list (no December dates found)",
     "Moxie Cinema showtimes",
     "The Mansion Theatre",
-    "Finley Farms happenings (no weekend listings found)",
-    "Wonders of Wildlife calendar",
+    "Pickwick & Cherry",
+    "Finley Farms happenings (no 2026 December listings found)",
     "417Jazz",
     "Fairs and Festivals MO",
     "Ozark Chamber",
